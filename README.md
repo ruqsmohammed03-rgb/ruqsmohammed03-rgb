@@ -10,6 +10,7 @@ Healthcare operations and data analyst with 5+ years of experience translating c
 
 | Project | Question / analysis | Tools |
 |---|---|---|
+| [Healthcare Revenue Cycle Analytics (synthetic claims)](https://github.com/ruqsmohammed03-rgb/healthcare-revenue-cycle-analytics) | Analyzes denials, first-pass payment, appeals, and open A/R aging with documented metric definitions | Python, SQLite, SQL |
 | [Hospital Quality Dashboard](https://ruqsmohammed03-rgb.github.io/Hospital-quality-dashboard/) | Explores CMS 30-day readmission performance by condition, state, and hospital | HTML, JavaScript, CMS data |
 | [Product Growth Experiment Lab](https://github.com/ruqsmohammed03-rgb/product-growth-experiment-lab) | Analyzes synthetic activation funnels, retention cohorts, and checkout experiment results | Python, SQLite, SQL |
 | [Retail Analytics (synthetic 2025 data)](https://github.com/ruqsmohammed03-rgb/retail-data-analytics-portfolio) | Examines revenue, profit, and margin across retail regions and categories | Python, HTML, data visualization |
