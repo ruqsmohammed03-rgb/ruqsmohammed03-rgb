@@ -2,18 +2,18 @@
 
 **Healthcare Operations & Data Analyst**
 
-I bring 5+ years of healthcare experience to data analysis, using SQL and Python to turn operational and clinical datasets into measurable decisions. My work focuses on revenue cycle operations, KPI reporting, dashboarding, and evaluating performance across teams and locations.
+Healthcare operations and data analyst with 5+ years of experience translating clinical and operational data into useful decisions. I use SQL and Python for revenue-cycle analysis, KPI reporting, dashboards, and performance evaluation across teams and locations.
 
 [LinkedIn](https://linkedin.com/in/ruqia-rasheed-1766a4ab) · [GitHub](https://github.com/ruqsmohammed03-rgb)
 
 ## Portfolio
 
-| Project | Business outcome | Tools |
+| Project | Question / analysis | Tools |
 |---|---|---|
-| [Product Growth Experiment Lab](https://github.com/ruqsmohammed03-rgb/product-growth-experiment-lab) | Measures activation funnels, cohort retention, A/B lift, confidence intervals, and experiment quality | Python, SQLite, SQL |
-| [Retail Analytics 2025](https://github.com/ruqsmohammed03-rgb/retail-data-analytics-portfolio) | Converts retail revenue and cost data into regional and category performance decisions | Python, HTML, Data visualization |
-| [Hospital Quality Dashboard](https://ruqsmohammed03-rgb.github.io/Hospital-quality-dashboard/) | Compares hospital readmission performance using CMS public data | HTML, JavaScript, CMS data |
-| [SQL Analytics](https://github.com/ruqsmohammed03-rgb/sql-analytics) | Demonstrates joins, CTEs, window functions, aggregation, filtering, and date analysis | SQL, SQLite |
+| [Hospital Quality Dashboard](https://ruqsmohammed03-rgb.github.io/Hospital-quality-dashboard/) | Explores CMS 30-day readmission performance by condition, state, and hospital | HTML, JavaScript, CMS data |
+| [Product Growth Experiment Lab](https://github.com/ruqsmohammed03-rgb/product-growth-experiment-lab) | Analyzes synthetic activation funnels, retention cohorts, and checkout experiment results | Python, SQLite, SQL |
+| [Retail Analytics (synthetic 2025 data)](https://github.com/ruqsmohammed03-rgb/retail-data-analytics-portfolio) | Examines revenue, profit, and margin across retail regions and categories | Python, HTML, data visualization |
+| [SQL Analytics](https://github.com/ruqsmohammed03-rgb/sql-analytics) | Demonstrates sales aggregation, regional customer ranking, and window-function analysis | SQL, SQLite |
 
 ## Core capabilities
 
@@ -25,4 +25,4 @@ I bring 5+ years of healthcare experience to data analysis, using SQL and Python
 
 ## Current focus
 
-Building production-style portfolio projects that connect data quality, reproducible analysis, and clear operational recommendations. I am learning scikit-learn and machine learning after establishing strong SQL, Python, and data-communication foundations.
+Applying SQL and Python to healthcare operations analytics, with an emphasis on reproducible reporting and clear operational recommendations.
